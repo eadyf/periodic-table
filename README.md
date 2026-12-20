@@ -1,4 +1,9 @@
 # Interactive Periodic Table · 
+<img width="1347" height="783" alt="image" src="https://github.com/user-attachments/assets/88bcefba-3fde-4760-b57e-7dcbb1813f7f" />
+<img width="1413" height="782" alt="image" src="https://github.com/user-attachments/assets/8fd6141e-c841-452b-b80a-bd4edc3bd1e3" />
+<img width="1881" height="842" alt="image" src="https://github.com/user-attachments/assets/7dd3713d-8936-489d-88dd-54f817bd0f8f" />
+
+
 
 An interactive, bilingual (English / Persian) periodic table of all 118 elements, built as **one single HTML file**. No installs, no libraries, no build step: open `index.html` in your browser and it works.
 
@@ -51,6 +56,11 @@ You can also host it for free with **GitHub Pages**: go to *Settings → Pages*,
 > The nicer fonts (Outfit, JetBrains Mono, Vazirmatn) load from Google Fonts when you are online. Offline, the page still works and uses your system fonts.
 
 ## Built with
+<img width="1907" height="852" alt="image" src="https://github.com/user-attachments/assets/14ff0a5a-410a-4adb-acb6-6378ef11c862" />
+<img width="1883" height="831" alt="image" src="https://github.com/user-attachments/assets/30ce3f86-131b-4a7c-9f9c-3a9ca432c660" />
+<img width="1900" height="907" alt="image" src="https://github.com/user-attachments/assets/f330ea92-d31a-47f9-80ef-566386a4c1bc" />
+
+
 
 Plain HTML, CSS and JavaScript. No frameworks, no dependencies.
 
